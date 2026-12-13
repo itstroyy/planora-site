@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs><radialGradient id="g" gradientUnits="userSpaceOnUse" cx="512" cy="512" r="560"><stop offset="0" stop-color="#1D4A36"/><stop offset="0.55" stop-color="#14251D"/><stop offset="1" stop-color="#0E1210"/></radialGradient></defs><rect width="1024" height="1024" fill="#0E1210"/><rect width="1024" height="1024" fill="url(#g)"/>
+<g transform="translate(154.6 85.8) scale(7.4)">
+<defs>
+<linearGradient id="a" gradientUnits="userSpaceOnUse" x1="86.2" y1="19.3" x2="32.5" y2="73.0"><stop offset="0" stop-color="#C4DDC3"/><stop offset="1" stop-color="#8FBC98"/></linearGradient>
+<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="86.2" y1="19.3" x2="32.5" y2="73.0"><stop offset="0" stop-color="#57A37D"/><stop offset="1" stop-color="#2E7D5B"/></linearGradient>
+</defs>
+<path d="M83.49 57.61A35 35 0 0 1 29.44 86.35" fill="none" stroke="#2E7D5B" stroke-width="8"/>
+<path d="M23.75 81.75A35 35 0 0 1 17.65 40.46" fill="none" stroke="#5FA07C" stroke-width="8"/>
+<path d="M21.77 34.41A35 35 0 0 1 47.89 22.01" fill="none" stroke="#A7C9A8" stroke-width="8"/>
+<path d="M31.69 72.19C25.08 48.39 51.95 21.52 85.43 18.45Z" fill="url(#a)"/>
+<path d="M33.31 73.81C57.11 80.42 83.98 53.55 87.05 20.07Z" fill="url(#b)"/>
+</g>
+</svg>
